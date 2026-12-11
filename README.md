@@ -1,16 +1,72 @@
-# React + Vite
+# Разработка интерфейса прогностической системы проходных баллов абитуриентов
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Веб-приложение для абитуриентов Кубанского государственного университета (КубГУ), предназначенное для ознакомления с историческими проходными баллами и подготовленными прогнозными значениями.
 
-Currently, two official plugins are available:
+## Описание проекта
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Приложение позволяет:
+- выбирать направление подготовки;
+- просматривать необходимые вступительные испытания;
+- вводить результаты ЕГЭ;
+- проверять корректность введённых баллов;
+- рассчитывать сумму баллов пользователя;
+- просматривать исторические проходные баллы;
+- сравнивать свои результаты с историческими и прогнозными значениями на 2027 год с помощью графика.
 
-## React Compiler
+Прогнозные значения заранее подготовлены и хранятся в отдельном JSON-файле. Веб-приложение загружает и отображает эти данные.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+В текущей версии рассматриваются направления подготовки с бюджетными местами.
 
-## Expanding the ESLint configuration
+## Используемые технологии
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React — разработка пользовательского интерфейса;
+- JavaScript — реализация логики приложения;
+- Vite — инструмент сборки и запуска проекта;
+- Chart.js и react-chartjs-2 — построение графиков;
+- JSON — хранение исторических данных, прогнозов и информации о вступительных испытаниях.
+
+## Структура проекта
+
+- `public/` — изображения и графические материалы;
+- `src/` — исходный код приложения;
+  - `data/` — файлы с исходными данными;
+  - `App.jsx` — основной компонент приложения;
+  - `App.css` — стили интерфейса;
+  - `index.css` — общие стили;
+  - `main.jsx` — точка входа приложения;
+- `package.json` — зависимости и команды проекта;
+- `vite.config.js` — конфигурация Vite.
+
+## Запуск проекта
+
+Для локального запуска необходимо установить Node.js.
+
+1. Склонировать репозиторий:
+
+   ```bash
+   git clone https://github.com/Damats23/kubgu-passing-score-predictor.git
+   ```
+
+2. Перейти в папку проекта:
+
+   ```bash
+   cd kubgu-passing-score-predictor
+   ```
+
+3. Установить зависимости:
+
+   ```bash
+   npm install
+   ```
+
+4. Запустить приложение:
+
+   ```bash
+   npm run dev
+   ```
+
+После запуска Vite предоставит локальный адрес, по которому можно открыть приложение в браузере.
+
+## Дальнейшее развитие
+
+В дальнейшем планируется разработка серверной части приложения и расширение набора направлений подготовки за счёт добавления платных мест.
