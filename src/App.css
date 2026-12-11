@@ -1,0 +1,583 @@
+
+/* ========================================
+   1. ОБЩИЕ НАСТРОЙКИ
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #243b53;
+}
+
+/* ========================================
+   2. ШАПКА САЙТА
+======================================== */
+
+.header {
+  width: 100%;
+  padding: 10px 6%;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(30, 90, 140, 0.08);
+  gap: 30px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+}
+
+.header nav {
+  display: flex;
+  gap: 30px;
+}
+
+.header nav a {
+  color: #376b96;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.header nav a:hover {
+  color: #0878c9;
+}
+
+/* ========================================
+   3. ОСНОВНАЯ ЧАСТЬ САЙТА
+======================================== */
+
+main {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 20px 5%;
+}
+
+/* Увеличенная ширина основного содержимого */
+main > div {
+  width: 100%;
+  max-width: 800px;
+  min-width: 0;
+}
+
+/* ========================================
+   4. ЗАГОЛОВКИ
+======================================== */
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #183b63;
+  font-size: 28px;
+}
+
+h3 {
+  margin-top: 30px;
+  margin-bottom: 20px;
+  color: #287db8;
+  font-size: 21px;
+}
+
+/* ========================================
+   5. ПРИВЕТСТВЕННЫЙ БЛОК
+======================================== */
+
+.welcome {
+  text-align: center;
+  margin-bottom: 20px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #dce8f1;
+  color: #183b63;
+}
+
+.welcome h2 {
+  color: #183b63;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.welcome h3 {
+  color: #183b63;
+  font-size: 20px;
+  margin: 10px 0 10px;
+}
+
+.welcome p {
+  color: #183b63;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.welcome ul {
+  color: #183b63;
+  padding-left: 22px;
+  line-height: 1.6;
+  font-size: 18px;
+  text-align: left;
+}
+
+.welcome-note {
+  color: #183b63;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ========================================
+   6. ПОЛЯ ВВОДА
+======================================== */
+
+label {
+  display: block;
+  margin-top: 18px;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #365d7d;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #c5ddeb;
+  border-radius: 9px;
+  background: #f8fcff;
+  color: #243b53;
+  font-size: 16px;
+  outline: none;
+  transition: 0.2s;
+}
+
+
+
+input:focus,
+select:focus {
+  border-color: #2389d1;
+  box-shadow: 0 0 0 3px rgba(35, 137, 209, 0.12);
+}
+
+/* Список направлений */
+
+select optgroup {
+  color: #183b63;
+  font-weight: bold;
+  background-color: #eaf5fc;
+}
+
+select option {
+  color: #243b53;
+  background-color: #ffffff;
+  font-weight: normal;
+}
+
+/* Заголовок блока вступительных испытаний */
+
+.exam-fields h3 {
+  color: #183b63;
+  font-size: 20px;
+  line-height: 1.5;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+/* Выпадающий список направлений */
+
+.direction-dropdown {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+}
+
+.direction-dropdown__trigger {
+  width: 100%;
+  margin-top: 0;
+  padding: 13px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8fcff;
+  color: #243b53;
+  border: 1px solid #c5ddeb;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: normal;
+  text-align: left;
+}
+
+.direction-dropdown__trigger:hover {
+  background: #f8fcff;
+  transform: none;
+}
+
+.direction-dropdown__menu {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  max-height: 400px;
+  overflow-y: auto;
+  background: #ffffff;
+  border: 1px solid #c5ddeb;
+  border-radius: 9px;
+  box-shadow: 0 5px 15px rgba(30, 90, 140, 0.15);
+  z-index: 1000;
+}
+
+/* Открытие вниз */
+.direction-dropdown__menu {
+  top: calc(100% + 5px);
+}
+
+/* Открытие вверх */
+.direction-dropdown__menu.open-up {
+  top: auto;
+  bottom: calc(100% + 5px);
+}
+
+.direction-dropdown__faculty {
+  padding: 9px 12px;
+  background: #eaf5fc;
+  color: #183b63;
+  font-weight: bold;
+}
+
+.direction-dropdown__option {
+  width: 100%;
+  margin: 0;
+  padding: 9px 15px;
+  background: #ffffff;
+  color: #243b53;
+  border-radius: 0;
+  font-size: 15px;
+  font-weight: normal;
+  text-align: left;
+}
+
+.direction-dropdown__option:hover {
+  background: #edf7fd;
+  color: #1769aa;
+  transform: none;
+}
+
+/* ========================================
+   7. ТЕКСТ И СООБЩЕНИЯ
+======================================== */
+
+p {
+  color: #243b53;
+  font-size: 14px;
+  margin-top: 7px;
+}
+
+/* ========================================
+   8. КНОПКИ
+======================================== */
+
+button {
+  display: block;
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #2389d1;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #1769aa;
+  transform: translateY(-1px);
+}
+
+/* ========================================
+   9. БЛОК РЕЗУЛЬТАТОВ
+======================================== */
+
+.result {
+  width: 100%;
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 2px solid #e1eff8;
+}
+.result h3{
+  text-align: center;
+}
+
+/* Описание результатов */
+
+.result-description {
+  max-width: 1200px;
+  margin: 10px auto 30px;
+  color: #243b53;
+  font-size: 17px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* ========================================
+   10. ТАБЛИЦА ИСТОРИЧЕСКИХ БАЛЛОВ
+======================================== */
+
+.history-table {
+  width: 280px;
+  min-width: 280px;
+  margin: 15px auto 35px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.history-table th,
+.history-table td {
+  padding: 7px 12px;
+  text-align: center;
+  border-bottom: 1px solid #dceaf4;
+}
+
+.history-table th {
+  background: #eaf5fc;
+  color: #1769aa;
+  font-size: 14px;
+}
+
+/* ========================================
+   11. ГРАФИК
+======================================== */
+
+.chart-container {
+  width: 100%;
+  max-width: 1500px;
+  height: 580px;
+  margin: 35px auto;
+  padding: 20px;
+  background: #f8fcff;
+  border: 1px solid #e1eff8;
+  border-radius: 12px;
+  scroll-margin-top: 20px;
+}
+
+/* ========================================
+   12. СРАВНЕНИЕ БАЛЛОВ АБИТУРИЕНТА
+======================================== */
+
+.applicant-result {
+  width: 100%;
+  margin-top: 35px;
+  padding: 30px;
+  background: #edf7fd;
+  border-radius: 12px;
+}
+
+.applicant-result h3 {
+  margin-top: 0;
+  margin-bottom: 22px;
+  color: #183b63;
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+/* Сумма баллов и прогноз */
+
+.applicant-scores {
+  color: #1769aa;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.8;
+}
+
+.applicant-scores p {
+  margin: 10px 0;
+  color: #1769aa;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.applicant-scores strong {
+  color: #1769aa;
+  font-size: 22px;
+}
+
+/* Сумма выше прогноза */
+
+.applicant-result .comparison-success {
+  color: #218838;
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 22px;
+  line-height: 1.5;
+}
+
+/* Сумма ниже прогноза */
+
+.applicant-result .comparison-warning {
+  color: #dc3545;
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 22px;
+  line-height: 1.5;
+}
+
+/* ========================================
+   13. ПОДВАЛ САЙТА
+======================================== */
+
+.footer {
+  width: 100%;
+  background-color: #ffffff;
+  border-top: 1px solid #dce8f1;
+  padding: 6px 30px;
+  margin-top: auto;
+}
+
+.footer-content {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+}
+
+.footer-logo {
+  display: block;
+  width: 110px;
+  height: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.footer-info {
+  color: #243b53;
+  text-align: left;
+}
+
+.footer-info h3 {
+  color: #183b63;
+  margin: 0 0 10px;
+  font-size: 14px;
+}
+
+.footer-info p {
+  color: #243b53;
+  margin: 6px 0;
+  font-size: 12px;
+}
+
+.footer-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 10px;
+}
+
+.footer-contacts strong {
+  color: #183b63;
+  font-size: 14px;
+}
+
+.footer-contacts p {
+  margin: 6px 0;
+}
+
+/* ========================================
+   14. АДАПТАЦИЯ ДЛЯ ПЛАНШЕТОВ И ТЕЛЕФОНОВ
+======================================== */
+
+@media (max-width: 900px) {
+  main {
+    padding: 30px 20px;
+  }
+
+  .chart-container {
+    height: 450px;
+  }
+
+  .footer-content {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 18px 20px;
+    flex-direction: column;
+  }
+
+  .header nav {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  main {
+    padding: 25px 15px;
+  }
+
+  h2 {
+    font-size: 23px;
+  }
+
+  .result-description {
+    font-size: 17px;
+  }
+
+  .chart-container {
+    height: 350px;
+    padding: 8px;
+  }
+
+  .applicant-result {
+    padding: 18px;
+  }
+
+  .applicant-result h3 {
+    font-size: 18px;
+  }
+
+  .applicant-scores p {
+    font-size: 17px;
+  }
+
+  .applicant-scores strong {
+    font-size: 19px;
+  }
+
+  .applicant-result .comparison-success,
+  .applicant-result .comparison-warning {
+    font-size: 17px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-info {
+    text-align: center;
+  }
+
+  .footer-contacts {
+    justify-content: center;
+    gap: 20px;
+  }
+}

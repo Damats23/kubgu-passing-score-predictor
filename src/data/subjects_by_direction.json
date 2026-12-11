@@ -1,0 +1,1104 @@
+{
+  "source": "Перечень вступительных испытаний КубГУ на 2026/27 учебный год",
+  "sourceFile": "2026_exams_b_0.pdf",
+  "academicYear": "2026/27",
+  "note": "Предварительное сопоставление с историческими направлениями. requiredSubjects — предметы без отметки ** в документе; choiceSubjects — предметы с отметкой ** (выбор поступающего). Для status=manual_required требуется ручная сверка профиля/названия. Документ относится к приёмной кампании 2026/27, не является подтверждением правил 2027/28.",
+  "directions": [
+    {
+      "specialty_code": "01.03.01",
+      "program_name": "Математика",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Физика",
+        "Информатика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 3
+    },
+    {
+      "specialty_code": "01.03.02",
+      "program_name": "Прикладная математика и информатика",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Информатика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [],
+      "chooseFromChoiceSubjects": 0,
+      "sourcePage": 3
+    },
+    {
+      "specialty_code": "01.05.01",
+      "program_name": "Фундаментальные математика и механика",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Физика",
+        "Информатика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 3
+    },
+    {
+      "specialty_code": "02.03.01",
+      "program_name": "Математика и компьютерные науки",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Информатика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [],
+      "chooseFromChoiceSubjects": 0,
+      "sourcePage": 3
+    },
+    {
+      "specialty_code": "02.03.02",
+      "program_name": "Фундаментальная информатика и информационные технологии",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Информатика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [],
+      "chooseFromChoiceSubjects": 0,
+      "sourcePage": 4
+    },
+    {
+      "specialty_code": "02.03.03",
+      "program_name": "Математическое обеспечение и администрирование информационных систем",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Информатика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [],
+      "chooseFromChoiceSubjects": 0,
+      "sourcePage": 4
+    },
+    {
+      "specialty_code": "03.03.02",
+      "program_name": "Физика",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Физика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Информатика",
+        "Математика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 4
+    },
+    {
+      "specialty_code": "03.03.03",
+      "program_name": "Радиофизика",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Физика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Информатика",
+        "Математика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 5
+    },
+    {
+      "specialty_code": "04.03.01",
+      "program_name": "Химия",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Химия",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Математика",
+        "Биология",
+        "Информатика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 6
+    },
+    {
+      "specialty_code": "05.03.01",
+      "program_name": "Геология",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Физика",
+        "Информатика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 1
+    },
+    {
+      "specialty_code": "05.03.02",
+      "program_name": "География",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "География",
+        "Информатика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 1
+    },
+    {
+      "specialty_code": "05.03.03",
+      "program_name": "Картография и геоинформатика",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "География",
+        "Информатика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 1
+    },
+    {
+      "specialty_code": "05.03.06",
+      "program_name": "Экология и природопользование",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "География",
+        "Информатика",
+        "Биология"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 1
+    },
+    {
+      "specialty_code": "06.03.01",
+      "program_name": "Биология",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Биология",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Химия",
+        "Математика",
+        "Информатика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 6
+    },
+    {
+      "specialty_code": "07.03.01",
+      "program_name": "Архитектура",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Черчение",
+        "Русский язык",
+        "Математика"
+      ],
+      "choiceSubjects": [],
+      "chooseFromChoiceSubjects": 0,
+      "sourcePage": 13
+    },
+    {
+      "specialty_code": "09.03.02",
+      "program_name": "Информационные системы и технологии",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Информатика",
+        "Физика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 5
+    },
+    {
+      "specialty_code": "09.03.03",
+      "program_name": "Прикладная информатика",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Информатика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [],
+      "chooseFromChoiceSubjects": 0,
+      "sourcePage": 4
+    },
+    {
+      "specialty_code": "09.03.04",
+      "program_name": "Программная инженерия",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Информатика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [],
+      "chooseFromChoiceSubjects": 0,
+      "sourcePage": 4
+    },
+    {
+      "specialty_code": "10.05.02",
+      "program_name": "Информационная безопасность телекоммуникационных систем",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Информатика",
+        "Физика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 5
+    },
+    {
+      "specialty_code": "11.03.01",
+      "program_name": "Радиотехника",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Физика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Информатика",
+        "Математика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 5
+    },
+    {
+      "specialty_code": "11.03.02",
+      "program_name": "Инфокоммуникационные технологии и системы связи",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Информатика",
+        "Физика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 5
+    },
+    {
+      "specialty_code": "11.03.04",
+      "program_name": "Электроника и наноэлектроника",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Физика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Информатика",
+        "Математика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 5
+    },
+    {
+      "specialty_code": "12.03.04",
+      "program_name": "Биотехнические системы и технологии",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Биология",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Информатика",
+        "Физика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 5
+    },
+    {
+      "specialty_code": "20.03.01",
+      "program_name": "Техносферная безопасность",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Информатика",
+        "Физика",
+        "Химия"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 6
+    },
+    {
+      "specialty_code": "21.05.03",
+      "program_name": "Технология геологической разведки",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Физика",
+        "Информатика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 2
+    },
+    {
+      "specialty_code": "27.03.01",
+      "program_name": "Стандартизация и метрология",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Химия",
+        "Физика",
+        "Информатика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 6
+    },
+    {
+      "specialty_code": "27.03.03",
+      "program_name": "Системный анализ и управление",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Физика",
+        "Информатика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 14
+    },
+    {
+      "specialty_code": "27.03.05",
+      "program_name": "Инноватика",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Физика",
+        "Информатика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 14
+    },
+    {
+      "specialty_code": "38.05.01",
+      "program_name": "Экономическая безопасность",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Математика",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Обществознание",
+        "История",
+        "Информатика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 15
+    },
+    {
+      "specialty_code": "39.03.01",
+      "program_name": "Социология",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Математика",
+        "История"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 7
+    },
+    {
+      "specialty_code": "39.03.02",
+      "program_name": "Социальная работа",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык",
+        "История"
+      ],
+      "choiceSubjects": [],
+      "chooseFromChoiceSubjects": 0,
+      "sourcePage": 16
+    },
+    {
+      "specialty_code": "39.03.03",
+      "program_name": "Организация работы с молодежью",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык",
+        "История"
+      ],
+      "choiceSubjects": [],
+      "chooseFromChoiceSubjects": 0,
+      "sourcePage": 16
+    },
+    {
+      "specialty_code": "40.03.01",
+      "program_name": "Юриспруденция",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "История",
+        "Иностранный язык"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 9
+    },
+    {
+      "specialty_code": "40.05.01",
+      "program_name": "Правовое обеспечение национальной безопасности",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "История",
+        "Иностранный язык"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 9
+    },
+    {
+      "specialty_code": "40.05.04",
+      "program_name": "Судебная и прокурорская деятельность",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "История"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 9
+    },
+    {
+      "specialty_code": "41.03.01",
+      "program_name": "Зарубежное регионоведение",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "История",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Иностранный язык",
+        "Обществознание"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 7
+    },
+    {
+      "specialty_code": "41.03.04",
+      "program_name": "Политология",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Русский язык",
+        "История"
+      ],
+      "choiceSubjects": [
+        "Обществознание",
+        "Иностранный язык"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 16
+    },
+    {
+      "specialty_code": "41.03.05",
+      "program_name": "Международные отношения",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "История",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Иностранный язык",
+        "Обществознание"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 7
+    },
+    {
+      "specialty_code": "41.03.06",
+      "program_name": "Публичная политика и социальные науки",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Иностранный язык",
+        "История"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 16
+    },
+    {
+      "specialty_code": "42.03.03",
+      "program_name": "Издательское дело",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Русский язык",
+        "Обществознание"
+      ],
+      "choiceSubjects": [
+        "История",
+        "Иностранный язык",
+        "Информатика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 10
+    },
+    {
+      "specialty_code": "43.03.01",
+      "program_name": "Сервис",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "История",
+        "География",
+        "Иностранный язык",
+        "Математика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 2
+    },
+    {
+      "specialty_code": "43.03.02",
+      "program_name": "Туризм",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "История",
+        "География",
+        "Иностранный язык"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 2
+    },
+    {
+      "specialty_code": "43.03.03",
+      "program_name": "Гостиничное дело",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "История",
+        "География",
+        "Иностранный язык"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 2
+    },
+    {
+      "specialty_code": "44.03.01",
+      "program_name": "Педагогическое образование (Биология)",
+      "requiredSubjects": [
+        "Биология",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Химия",
+        "Математика",
+        "Обществознание"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.03.01",
+      "program_name": "Педагогическое образование (Детская педагогика и психология)",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Математика",
+        "Биология"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.03.01",
+      "program_name": "Педагогическое образование (Начальное образование)",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Математика",
+        "Биология",
+        "Литература",
+        "История",
+        "География",
+        "Иностранный язык"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.03.01",
+      "program_name": "Педагогическое образование (Химия)",
+      "requiredSubjects": [
+        "Русский язык",
+        "Химия"
+      ],
+      "choiceSubjects": [
+        "Обществознание",
+        "Математика",
+        "Биология"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.03.02",
+      "program_name": "Психолого-педагогическое образование",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Биология",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Математика",
+        "Обществознание"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 17
+    },
+    {
+      "specialty_code": "44.03.03",
+      "program_name": "Специальное (дефектологическое) образование",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Биология",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Математика",
+        "Обществознание"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 17
+    },
+    {
+      "specialty_code": "44.03.05",
+      "program_name": "Педагогическое образование (с двумя профилями подготовки - Филологическое образование. Русский язык как иностранный)",
+      "requiredSubjects": [
+        "Русский язык",
+        "Литература"
+      ],
+      "choiceSubjects": [
+        "Обществознание",
+        "Иностранный язык",
+        "История"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.03.05",
+      "program_name": "Педагогическое образование (с двумя профилями подготовки – Английский язык, Китайский язык)",
+      "requiredSubjects": [
+        "Русский язык",
+        "Иностранный язык"
+      ],
+      "choiceSubjects": [
+        "Обществознание",
+        "Литература",
+        "История"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.03.05",
+      "program_name": "Педагогическое образование (с двумя профилями подготовки – Английский язык, Немецкий язык)",
+      "requiredSubjects": [
+        "Русский язык",
+        "Иностранный язык"
+      ],
+      "choiceSubjects": [
+        "Обществознание",
+        "Литература",
+        "История"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.03.05",
+      "program_name": "Педагогическое образование (с двумя профилями подготовки – Английский язык, Новогреческий язык)",
+      "requiredSubjects": [
+        "Русский язык",
+        "Иностранный язык"
+      ],
+      "choiceSubjects": [
+        "Обществознание",
+        "Литература",
+        "История"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.03.05",
+      "program_name": "Педагогическое образование (с двумя профилями подготовки – Английский язык, Новогреческий язык)",
+      "requiredSubjects": [
+        "Русский язык",
+        "Иностранный язык"
+      ],
+      "choiceSubjects": [
+        "Обществознание",
+        "Литература",
+        "История"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.03.05",
+      "program_name": "Педагогическое образование (с двумя профилями подготовки – География, Безопасность жизнедеятельности)",
+      "requiredSubjects": [
+        "Русский язык",
+        "Обществознание"
+      ],
+      "choiceSubjects": [
+        "Математика",
+        "География"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.03.05",
+      "program_name": "Педагогическое образование (с двумя профилями подготовки – Изобразительное искусство, Компьютерная графика)",
+      "status": "confirmed_manual",
+      "requiredSubjects": [
+        "Изобразительное искусство",
+        "Русский язык",
+        "Обществознание"
+      ],
+      "choiceSubjects": [],
+      "chooseFromChoiceSubjects": 0,
+      "sourcePage": null
+    },
+    {
+      "specialty_code": "44.03.05",
+      "program_name": "Педагогическое образование (с двумя профилями подготовки – История, Казачество в истории России)",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Литература",
+        "Иностранный язык",
+        "История"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.03.05",
+      "program_name": "Педагогическое образование (с двумя профилями подготовки – История, Обществознание)",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Литература",
+        "Иностранный язык",
+        "История"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.03.05",
+      "program_name": "Педагогическое образование (с двумя профилями подготовки – Математика, Информатика)",
+      "requiredSubjects": [
+        "Русский язык",
+        "Математика"
+      ],
+      "choiceSubjects": [
+        "Обществознание",
+        "Информатика"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.03.05",
+      "program_name": "Педагогическое образование (с двумя профилями подготовки – Начальное образование, Дошкольное образование)",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Иностранный язык",
+        "Литература",
+        "Биология",
+        "География"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.03.05",
+      "program_name": "Педагогическое образование (с двумя профилями подготовки – Обществоведческое образование, Дополнительное образование)",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Иностранный язык",
+        "История",
+        "Математика"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.03.05",
+      "program_name": "Педагогическое образование (с двумя профилями подготовки – Русский язык, Литература)",
+      "requiredSubjects": [
+        "Русский язык",
+        "Литература"
+      ],
+      "choiceSubjects": [
+        "Обществознание",
+        "Иностранный язык",
+        "История"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.03.05",
+      "program_name": "Педагогическое образование (с двумя профилями подготовки – Технологическое образование, Физика)",
+      "requiredSubjects": [
+        "Русский язык",
+        "Обществознание"
+      ],
+      "choiceSubjects": [
+        "Математика",
+        "Физика",
+        "История",
+        "Иностранный язык"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "44.05.01",
+      "program_name": "Педагогика и психология девиантного поведения",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Математика",
+        "Биология"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 18
+    },
+    {
+      "specialty_code": "45.03.01",
+      "program_name": "Филология (профили: Зарубежная филология; Прикладная филология и иностранные языки)",
+      "requiredSubjects": [
+        "Иностранный язык",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Литература",
+        "Обществознание"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "45.03.01",
+      "program_name": "Филология (профили: Отечественная филология, Прикладная филология)",
+      "requiredSubjects": [
+        "Русский язык",
+        "Литература"
+      ],
+      "choiceSubjects": [
+        "Иностранный язык",
+        "Обществознание",
+        "История"
+      ],
+      "status": "confirmed_manual"
+    },
+    {
+      "specialty_code": "45.03.02",
+      "program_name": "Лингвистика",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Иностранный язык",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "История",
+        "Обществознание"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 12
+    },
+    {
+      "specialty_code": "45.03.03",
+      "program_name": "Фундаментальная и прикладная лингвистика",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Иностранный язык",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "Математика",
+        "История",
+        "Информатика",
+        "Обществознание"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 12
+    },
+    {
+      "specialty_code": "45.05.01",
+      "program_name": "Перевод и переводоведение",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Иностранный язык",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "История",
+        "Информатика",
+        "Обществознание"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 12
+    },
+    {
+      "specialty_code": "46.03.01",
+      "program_name": "История",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "История",
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [],
+      "chooseFromChoiceSubjects": 0,
+      "sourcePage": 8
+    },
+    {
+      "specialty_code": "46.03.02",
+      "program_name": "Документоведение и архивоведение",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Русский язык",
+        "История"
+      ],
+      "choiceSubjects": [
+        "Обществознание",
+        "Иностранный язык",
+        "Информатика"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 16
+    },
+    {
+      "specialty_code": "48.03.01",
+      "program_name": "Теология",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Обществознание",
+        "Русский язык"
+      ],
+      "choiceSubjects": [
+        "История",
+        "Иностранный язык",
+        "Литература"
+      ],
+      "chooseFromChoiceSubjects": 1,
+      "sourcePage": 8
+    },
+    {
+      "specialty_code": "54.03.01",
+      "program_name": "Дизайн",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Композиция: дизайн",
+        "Черчение",
+        "Русский язык",
+        "Литература"
+      ],
+      "choiceSubjects": [],
+      "chooseFromChoiceSubjects": 0,
+      "sourcePage": 13
+    },
+    {
+      "specialty_code": "54.03.02",
+      "program_name": "Декоративно-прикладное искусство и народные промыслы",
+      "status": "confirmed_manual",
+      "requiredSubjects": [
+        "Изобразительное искусство",
+        "Русский язык",
+        "Литература"
+      ],
+      "choiceSubjects": [],
+      "chooseFromChoiceSubjects": 0,
+      "sourcePage": null
+    },
+    {
+      "specialty_code": "54.03.03",
+      "program_name": "Искусство костюма и текстиля",
+      "status": "matched_by_code",
+      "requiredSubjects": [
+        "Рисунок",
+        "Русский язык",
+        "Литература"
+      ],
+      "choiceSubjects": [],
+      "chooseFromChoiceSubjects": 0,
+      "sourcePage": 13
+    }
+  ]
+}
